@@ -1,0 +1,7 @@
+{
+  "name": "MedScribe Audio",
+  "description": "A medical transcription tool for nurses to review patient medication orders from audio files or recordings.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
